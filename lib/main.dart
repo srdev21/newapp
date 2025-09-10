@@ -5,6 +5,8 @@ import 'package:newapp/NavigationRail_Widget.dart';
 import 'package:newapp/SnackBarWidget.dart';
 import 'package:newapp/TimeAndDatePicker.dart';
 
+import 'AlertDialogTest.dart';
+
 void main() {
   runApp(const MyApp());
 }
@@ -18,9 +20,9 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.red, brightness: Brightness.dark,
+        primarySwatch: Colors.red, brightness: Brightness.light,
       ),
-      home: NavigationRail_Widget()
+      home: AlertDialogTest()
     );
   }
 }
