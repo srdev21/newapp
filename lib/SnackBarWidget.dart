@@ -6,7 +6,7 @@ class SnackBarWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Text Widget Demo"),
+      appBar: AppBar(title: const Text("SnackBar"),
       backgroundColor: Colors.blueAccent,
         titleTextStyle: TextStyle(
           color: Colors.white,

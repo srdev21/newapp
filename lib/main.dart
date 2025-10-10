@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:newapp/AppBarPractice.dart';
 import 'package:newapp/BottomNaveController.dart';
+import 'package:newapp/BottomSheetWidget.dart';
+import 'package:newapp/DrawerPractice.dart';
+import 'package:newapp/ExitDialog_LA.dart';
 import 'package:newapp/NavigationRail_Widget.dart';
+import 'package:newapp/SnacbarBluePrint.dart';
 import 'package:newapp/SnackBarWidget.dart';
 import 'package:newapp/TimeAndDatePicker.dart';
+import 'package:newapp/inkWellAndGesture.dart';
 
 import 'AlertDialogTest.dart';
 
@@ -22,7 +27,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.red, brightness: Brightness.light,
       ),
-      home: AlertDialogTest()
+      home: DrawerPractice()
     );
   }
 }
